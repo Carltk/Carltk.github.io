@@ -1,5 +1,5 @@
 title: Carl Kamper
-description: Senior Software Engineer — Fuel & Fleet Management, Embedded Systems, AI Tooling
+description: Engineer across embedded firmware, PCB design, Go & PostgreSQL, and AI/MCP tooling
 theme: minima
 
 author:
@@ -7,6 +7,7 @@ author:
   email: carl@carlk.org
 
 github_username: Carltk
+linkedin_username: carltk
 
 minima:
   skin: classic

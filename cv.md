@@ -7,15 +7,17 @@ permalink: /cv/
 
 **Email:** carl@carlk.org
 **GitHub:** [github.com/Carltk](https://github.com/Carltk)
+**LinkedIn:** [linkedin.com/in/carltk](https://www.linkedin.com/in/carltk)
 **Location:** Sydney/Australia
 ---
 
 ## Summary
 
-- Technology generalist with 36 years of continuous experience at a single company — spanning field service, embedded hardware, software engineering, R&D, IT infrastructure, and modern full-stack development.
-- Unusual breadth across the full technology stack: from PCB design and microcontroller firmware through to cloud-adjacent web applications, autonomous AI agent systems, and MCP server development.
-- Demonstrated capacity to bridge legacy and modern systems — including integrating decades-old Access97 databases with contemporary AI tooling via custom MCP servers.
-- Active independent developer maintaining a current GitHub portfolio across Go, Python, TypeScript, C++, and embedded C.
+- Engineer working across six domains that rarely sit in one person: embedded firmware, PCB design, backend services, database architecture, full-stack web, and AI/LLM tooling.
+- Currently architecting and building WebFMS — a ground-up Go and PostgreSQL replacement for a 30-year-old commercial platform, spanning binary device comms, REST API, web frontend, and automated data migration.
+- Sole developer of a commercial fuel and fleet management product line with 900+ installations across Australia, owned end to end from the circuit board to the reporting layer.
+- Specialist in bridging legacy and modern systems: Access97 databases exposed to LLMs through custom MCP servers, VB6 platforms migrated to Go and PostgreSQL, Protel 99SE PCB designs converted to KiCad, serial protocols carried onto TCP/IP.
+- Field-grounded. Began by installing and servicing these systems on customer sites, which still shapes how the products get designed.
 
 ---
 
@@ -30,7 +32,7 @@ Go, Python, TypeScript, JavaScript, C++, Shell scripting
 Go/Templ, HTMX, Alpine.js, Tailwind CSS
 
 **Database**
-SQL Server, Microsoft Access/Jet, SQLite
+PostgreSQL (schema design, row-level security, multi-tenancy), SQL Server, Microsoft Access/Jet, SQLite
 
 **AI & LLM Tooling**
 MCP (Model Context Protocol) server development, Claude API integrations, autonomous agent system design and operation
@@ -60,6 +62,12 @@ VB6, Crystal Reports (v6 & v11), Microsoft Access/Jet, Assembler (8051, 68HC08),
 Datafuel Financial Systems develops and supports computerised fleet and fuel management database solutions, with 900+ installations across Australia serving transport companies and local government clients.
 
 **Responsibilities:** Lead R&D across embedded hardware, firmware, and PC-side software for the full product range. Secondary responsibility for all company IT infrastructure.
+
+**Platform Modernisation — WebFMS (2026–present)**
+- Architect and sole developer of WebFMS, a clean-slate replacement for the company's 30-year-old Access/VB6 platform: a Go monorepo comprising a device communications server, REST API, web frontend, and migration tooling, on PostgreSQL.
+- Built the automated Access-to-PostgreSQL migration path, including schema auditing tooling that surfaced whole classes of silent data loss the previous process could not detect.
+- Designed multi-tenant data isolation on PostgreSQL row-level security, enabling a hosted deployment to run alongside existing on-premise installations.
+- Ported the binary console communications protocol from VB6 to a declarative, table-driven Go codec, verified byte-exact against live production data.
 
 **Embedded Hardware & Firmware**
 
@@ -138,6 +146,8 @@ Selected repositories at [github.com/Carltk](https://github.com/Carltk):
 
 - **[mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)** — Go MCP server providing AI assistant access to legacy Access97 databases; bridges 30-year-old data infrastructure with modern LLM tooling.
 - **[mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)** — Python MCP server supporting both modern Access/SQLite and legacy Access97 formats.
+- **[protel2kicad](https://github.com/Carltk/protel2kicad)** — converts Protel 99SE schematic and PCB files to KiCad 7, rescuing two decades of hardware designs from a dead EDA format.
+- **[picobot](https://github.com/Carltk/picobot)** — a lightweight self-hosted bot in a single Go binary.
 
 ---
 
