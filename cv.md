@@ -16,7 +16,7 @@ permalink: /cv/
 - Engineer working across six domains that rarely sit in one person: embedded firmware, PCB design, backend services, database architecture, full-stack web, and AI/LLM tooling.
 - Currently architecting and building WebFMS — a ground-up Go and PostgreSQL replacement for a 30-year-old commercial platform, spanning binary device comms, REST API, web frontend, and automated data migration.
 - Sole developer of a commercial fuel and fleet management product line with 900+ installations across Australia, owned end to end from the circuit board to the reporting layer.
-- Specialist in bridging legacy and modern systems: Access97 databases exposed to LLMs through custom MCP servers, VB6 platforms migrated to Go and PostgreSQL, Protel 99SE PCB designs converted to KiCad, serial protocols carried onto TCP/IP.
+- Specialist in bridging legacy and modern systems: Access97 databases exposed to LLMs through custom MCP servers, VB6 platforms migrated to Go and PostgreSQL, serial protocols carried onto TCP/IP.
 - Field-grounded. Began by installing and servicing these systems on customer sites, which still shapes how the products get designed.
 
 ---
@@ -146,8 +146,8 @@ Selected repositories at [github.com/Carltk](https://github.com/Carltk):
 
 - **[mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)** — Go MCP server providing AI assistant access to legacy Access97 databases; bridges 30-year-old data infrastructure with modern LLM tooling.
 - **[mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)** — Python MCP server supporting both modern Access/SQLite and legacy Access97 formats.
-- **[protel2kicad](https://github.com/Carltk/protel2kicad)** — converts Protel 99SE schematic and PCB files to KiCad 7, rescuing two decades of hardware designs from a dead EDA format.
-- **[picobot](https://github.com/Carltk/picobot)** — a lightweight self-hosted bot in a single Go binary.
+- **[NZ_Proto_PMod](https://github.com/Carltk/NZ_Proto_PMod)** — KiCad hardware design for a protocol personality module: schematic, PCB layout, and separate master and slave boards.
+- **[esphome-custom-adc](https://github.com/Carltk/esphome-custom-adc)** — custom ADC component for ESPHome in C++.
 
 ---
 

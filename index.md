@@ -17,8 +17,9 @@ fixed and the sites never stop dispensing fuel, so the new system accommodates t
 protocol, never the reverse.
 
 The thread through all of it is bridging old and new: MCP servers that let LLMs query
-Access97 databases, a converter that lifts Protel 99SE PCB designs into KiCad, serial
-device protocols carried onto TCP/IP after a carrier stranded ninety sites.
+Access97 databases, serial device protocols carried onto TCP/IP after a carrier
+stranded ninety sites, VB6 kept alive in production while its replacement gets
+built in Go.
 
 I started out installing and commissioning these systems on customer sites. That is
 still the most useful thing on my CV — it is hard to design a good industrial product
