@@ -9,7 +9,9 @@ getting old systems and new tooling to talk to each other.
 
 ## Showcase
 
-### [luckfox-ui](https://github.com/Carltk/luckfox-ui)
+### luckfox-ui
+*Source release pending.*
+
 A config-driven touchscreen dashboard for the Luckfox Pico (Rockchip RV1103,
 ARM Cortex-A7), written in pure Go with CGO disabled and no module dependencies
 beyond the standard library. It talks to the Linux framebuffer and evdev
