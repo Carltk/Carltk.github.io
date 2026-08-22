@@ -21,6 +21,11 @@ Access97 databases, serial device protocols carried onto TCP/IP after a carrier
 stranded ninety sites, VB6 kept alive in production while its replacement gets
 built in Go.
 
+Away from work I write embedded Go — most recently
+[luckfox-ui](https://github.com/Carltk/luckfox-ui), a touchscreen dashboard for the
+Luckfox Pico that drives the Linux framebuffer and evdev touchscreen through raw
+ioctls, CGO disabled, standard library only.
+
 I started out installing and commissioning these systems on customer sites. That is
 still the most useful thing on my CV — it is hard to design a good industrial product
 if you have never had to service one in the rain.
