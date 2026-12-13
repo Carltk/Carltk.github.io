@@ -25,6 +25,13 @@ Away from work I write embedded Go — most recently **luckfox-ui**, a touchscre
 dashboard for the Luckfox Pico that drives the Linux framebuffer and evdev
 touchscreen through raw ioctls, CGO disabled, standard library only.
 
+I also build the small desktop tools I want while working with AI agents:
+[**SessionLights**](https://github.com/Carltk/sessionlights), one coloured light per
+Claude Code session so I can see which one is waiting on me, and
+[**BranchBar**](https://github.com/Carltk/branchbar), a top-bar chip that drops down
+a git lane graph of branches, worktrees and open pull requests. Both in Go, on
+Windows and Linux.
+
 I started out installing and commissioning these systems on customer sites. That is
 still the most useful thing on my CV — it is hard to design a good industrial product
 if you have never had to service one in the rain.
