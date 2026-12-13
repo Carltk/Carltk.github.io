@@ -53,5 +53,17 @@ Enhanced version of the Arduino Streams class.
 
 ## Tools
 
+### [SessionLights](https://github.com/Carltk/sessionlights)
+One coloured light per Claude Code session, always in view, so you can see which
+session is busy, idle or waiting on you without cycling through terminal tabs.
+An always-on-top strip with a clock and system stats on Windows, a top-panel bar
+on Linux. Ships as a Claude Code plugin, written in Go.
+
+### [BranchBar](https://github.com/Carltk/branchbar)
+A small chip in the top bar that drops down a lane graph of a git repo: branches,
+worktrees, what is and isn't pushed, and open pull requests with their CI and
+review state. Read-only, redraws within half a second of any ref moving. Go, on
+Windows and Linux.
+
 ### [Linux_bin_utils](https://github.com/Carltk/Linux_bin_utils)
 Shell utilities I use across my own machines.
