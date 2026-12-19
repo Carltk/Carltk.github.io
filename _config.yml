@@ -9,6 +9,11 @@ author:
 github_username: Carltk
 linkedin_username: carltk
 
+header_pages:
+  - index.md
+  - projects.md
+  - cv.md
+
 minima:
   skin: classic
 

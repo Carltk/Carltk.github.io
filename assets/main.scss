@@ -1,0 +1,10 @@
+---
+---
+
+@import "minima";
+
+// Nav links take the link colour so they read as clickable.
+.site-nav .page-link,
+.site-nav .page-link:visited {
+  color: $brand-color;
+}
