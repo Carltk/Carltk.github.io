@@ -143,7 +143,7 @@ More detail on the [Projects](/projects) page.
 - **[Docker Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)** — edit and apply any Compose stack; in Community Applications.
 - **[SessionLights](https://github.com/Carltk/sessionlights)** — one coloured light per Claude Code session, showing which needs you.
 - **[BranchBar](https://github.com/Carltk/branchbar)** — top-bar git lane graph of branches, worktrees and pull requests.
-- **luckfox-ui** *(source release pending)* — pure-Go touchscreen dashboard for the Luckfox Pico.
+- **[luckfox-ui](https://github.com/Carltk/luckfox-ui)** — pure-Go touchscreen dashboard for the Luckfox Pico.
 - **[mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)** — Go MCP server giving AI assistants access to Access97 databases.
 - **[mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)** — Python MCP server for Access/SQLite and Access97.
 

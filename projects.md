@@ -38,10 +38,8 @@ Shell utilities I use across my own machines.
 
 ## Hardware
 
-### luckfox-ui
-*Source release pending.*
-
-A config-driven touchscreen dashboard for the [Luckfox Pico](https://www.luckfox.com/EN-Luckfox-Pico-Ultra?ci=506) (Rockchip RV1103,
+### [luckfox-ui](https://github.com/Carltk/luckfox-ui)
+A config-driven touchscreen dashboard for the [Luckfox Pico](https://www.luckfox.com/EN-Luckfox-Pico-Ultra?ci=506) (Rockchip RV1106G3,
 ARM Cortex-A7), written in pure Go with CGO disabled and no module dependencies
 beyond the standard library. It talks to the Linux framebuffer and evdev
 touchscreen directly through raw ioctls, polls a JSON API, and renders typed
