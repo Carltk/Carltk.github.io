@@ -3,8 +3,6 @@ layout: page
 title: CV
 permalink: /cv/
 ---
-# Carl Kamper
-
 [carl@carlk.org](mailto:carl@carlk.org) · [github.com/Carltk](https://github.com/Carltk) · [linkedin.com/in/carltk](https://www.linkedin.com/in/carltk) · Sydney, Australia
 
 ---
