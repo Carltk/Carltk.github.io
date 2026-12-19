@@ -32,6 +32,10 @@ Claude Code session so I can see which one is waiting on me, and
 a git lane graph of branches, worktrees and open pull requests. Both in Go, on
 Windows and Linux.
 
+For my home and office servers I wrote [**Stack Edit**](https://github.com/Carltk/unraid-stack-edit),
+an Unraid plugin that adds Edit Stack to every Docker Compose container. It is now in
+Unraid's Community Applications library.
+
 I started out installing and commissioning these systems on customer sites. That is
 still the most useful thing on my CV — it is hard to design a good industrial product
 if you have never had to service one in the rain.

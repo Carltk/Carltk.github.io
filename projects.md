@@ -29,29 +29,19 @@ events accumulate across `ABS_X`, `ABS_Y` and `BTN_TOUCH` and flush once per
 These are the traps that only show up on the target hardware, which is exactly
 why they are worth writing down.
 
-## Legacy meets AI
-
-### [mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)
-MCP server in Go providing AI assistant access to legacy Access97 databases.
-Bridges 30-year-old data infrastructure with modern LLM tooling.
-
-### [mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)
-Python MCP server supporting both modern Access/SQLite and legacy Access97 formats.
-
-## Hardware
-
-### [NZ_Proto_PMod](https://github.com/Carltk/NZ_Proto_PMod)
-KiCad hardware design for a protocol personality module — schematic, PCB layout,
-and separate master and slave boards. Adapts a fuel console to New Zealand pump
-protocols without changing the console itself.
-
-### [esphome-custom-adc](https://github.com/Carltk/esphome-custom-adc)
-Custom ADC component for ESPHome, written in C++.
-
-### [Arduino-Custom-Streams](https://github.com/Carltk/Arduino-Custom-Streams)
-Enhanced version of the Arduino Streams class.
-
 ## Tools
+
+### [Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)
+*In Unraid's Community Applications library.*
+
+Unraid's own Edit button only works for template containers. If you run your apps
+as Docker Compose stacks, changing one means a shell. Stack Edit adds **Edit Stack**
+to the container menu on the Docker tab and the Dashboard, for every compose
+container, and opens every file that stack uses in a tabbed editor: compose files
+and overrides, the `.env`, each service's `env_file` and Dockerfile. It refuses to
+save a stack that `docker compose config` rejects or a file that changed on disk
+since you opened it, keeps the last 20 versions of each file, and applies the change
+with live output. PHP, MIT licensed.
 
 ### [SessionLights](https://github.com/Carltk/sessionlights)
 One coloured light per Claude Code session, always in view, so you can see which
@@ -67,3 +57,12 @@ Windows and Linux.
 
 ### [Linux_bin_utils](https://github.com/Carltk/Linux_bin_utils)
 Shell utilities I use across my own machines.
+
+## Legacy meets AI
+
+### [mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)
+MCP server in Go providing AI assistant access to legacy Access97 databases.
+Bridges 30-year-old data infrastructure with modern LLM tooling.
+
+### [mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)
+Python MCP server supporting both modern Access/SQLite and legacy Access97 formats.
