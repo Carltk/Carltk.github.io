@@ -142,12 +142,12 @@ Datafuel Financial Systems develops and supports computerised fleet and fuel man
 
 More detail on the [Projects](/projects) page.
 
-- **[Docker Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)** — Unraid plugin that edits, validates and applies any Docker Compose stack from the container menu; in Unraid's Community Applications library.
-- **[SessionLights](https://github.com/Carltk/sessionlights)** — one coloured light per Claude Code session showing which one is waiting on you; Go, Windows and Linux.
-- **[BranchBar](https://github.com/Carltk/branchbar)** — top-bar git lane graph of branches, worktrees and open pull requests; Go, Windows and Linux.
-- **luckfox-ui** *(source release pending)* — touchscreen dashboard for the Luckfox Pico in pure Go, driving the framebuffer and touchscreen through raw ioctls.
-- **[mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)** — Go MCP server giving AI assistants access to legacy Access97 databases.
-- **[mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)** — Python MCP server for modern Access/SQLite and legacy Access97 formats.
+- **[Docker Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)** — edit and apply any Compose stack; in Community Applications.
+- **[SessionLights](https://github.com/Carltk/sessionlights)** — one coloured light per Claude Code session, showing which needs you.
+- **[BranchBar](https://github.com/Carltk/branchbar)** — top-bar git lane graph of branches, worktrees and pull requests.
+- **luckfox-ui** *(source release pending)* — pure-Go touchscreen dashboard for the Luckfox Pico.
+- **[mcp-accessdb-go](https://github.com/Carltk/mcp-accessdb-go)** — Go MCP server giving AI assistants access to Access97 databases.
+- **[mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)** — Python MCP server for Access/SQLite and Access97.
 
 ---
 
