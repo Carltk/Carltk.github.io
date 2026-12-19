@@ -9,10 +9,10 @@ getting old systems and new tooling to talk to each other.
 
 ## Tools
 
-### [Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)
+### [Docker Stack Edit for Unraid](https://github.com/Carltk/unraid-stack-edit)
 *In Unraid's Community Applications library.*
 
-Unraid's own Edit button only works for template containers. If you run your apps
+Unraid's own Docker Edit button only works for template containers. If you run your apps
 as Docker Compose stacks, changing one means a shell or the janky bottom of page
 compose section. Stack Edit adds **Edit Stack** to the container menu on the Docker tab and the Dashboard, for every compose
 container, and opens every file that stack uses in a tabbed editor: compose files
@@ -41,7 +41,7 @@ Shell utilities I use across my own machines.
 ### luckfox-ui
 *Source release pending.*
 
-A config-driven touchscreen dashboard for the Luckfox Pico (Rockchip RV1103,
+A config-driven touchscreen dashboard for the [Luckfox Pico](https://www.luckfox.com/EN-Luckfox-Pico-Ultra?ci=506) (Rockchip RV1103,
 ARM Cortex-A7), written in pure Go with CGO disabled and no module dependencies
 beyond the standard library. It talks to the Linux framebuffer and evdev
 touchscreen directly through raw ioctls, polls a JSON API, and renders typed
