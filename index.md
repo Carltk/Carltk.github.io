@@ -42,3 +42,5 @@ on my CV — it is hard to design a good industrial product if you have never ha
 service one in the rain.
 
 [View my CV](/cv) · [Projects](/projects) · [GitHub](https://github.com/Carltk) · [LinkedIn](https://www.linkedin.com/in/carltk)
+
+{% include external-links.html %}

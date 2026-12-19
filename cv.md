@@ -162,3 +162,5 @@ Selected repositories at [github.com/Carltk](https://github.com/Carltk):
 ## Interests
 
 Cycling, skiing, hiking, snorkelling, weight training, nutrition, yoga, electronics and personal technology projects, motorcycling.
+
+{% include external-links.html %}

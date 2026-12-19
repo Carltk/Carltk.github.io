@@ -55,3 +55,5 @@ Bridges 30-year-old data infrastructure with modern LLM tooling.
 
 ### [mcp-server-access-mdb-with-access97](https://github.com/Carltk/mcp-server-access-mdb-with-access97)
 Python MCP server supporting both modern Access/SQLite and legacy Access97 formats.
+
+{% include external-links.html %}
