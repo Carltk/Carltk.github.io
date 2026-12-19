@@ -36,8 +36,9 @@ For my home and office servers I wrote [**Stack Edit**](https://github.com/Carlt
 an Unraid plugin that adds Edit Stack to every Docker Compose container. It is now in
 Unraid's Community Applications library.
 
-I started out installing and commissioning these systems on customer sites. That is
-still the most useful thing on my CV — it is hard to design a good industrial product
-if you have never had to service one in the rain.
+Before I designed any of the fuel and fleet management hardware, I spent years
+installing and commissioning it on customer sites. That is still the most useful thing
+on my CV — it is hard to design a good industrial product if you have never had to
+service one in the rain.
 
 [View my CV](/cv) · [Projects](/projects) · [GitHub](https://github.com/Carltk) · [LinkedIn](https://www.linkedin.com/in/carltk)
